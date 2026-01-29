@@ -10,9 +10,9 @@ import s1 from "@/assets/s1.png";
 import t1 from "@/assets/t1.png";
 
 const products = [
-  { id: 1, name: "Shorts - Color Rust", price: 69.99, image: c1 },
-  { id: 2, name: "Shorts - Color Olive", price: 69.99, image: z1 },
-  { id: 3, name: "Shorts - Color Grey", price: 69.99, image: s1 },
+  { id: 1, name: "Shorts - Color Rust", price: 49.99, image: c1 },
+  { id: 2, name: "Shorts - Color Olive", price: 49.99, image: z1 },
+  { id: 3, name: "Shorts - Color Grey", price: 49.99, image: s1 },
   { id: 4, name: "Summer Bag", price: 59.99, image: t1 },
 ];
 
@@ -58,7 +58,7 @@ const Index = () => {
               </span>
               <h1 className="section-title leading-tight">
                 Móda z<br />
-                <span className="italic font-bold">recyklovaných</span><br />
+                <span className="font-bold">recyklovaných</span><br />
                 uterákov
               </h1>
               <p className="text-muted-foreground text-lg max-w-md leading-relaxed">

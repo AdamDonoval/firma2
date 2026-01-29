@@ -31,7 +31,8 @@ const Contact = () => {
 
     setLoading(true);
     try {
-      const payload: any = { name, email, message, to: CONTACT_EMAIL };
+      const subject = `Nová správa z webu – ${name || "neznámy"}`;
+      const payload: any = { name, email, message, to: CONTACT_EMAIL, subject };
       const secret = ((import.meta as any)?.env?.VITE_CONTACT_SECRET as string) || "";
       if (secret) payload.secret = secret;
 
@@ -45,7 +46,7 @@ const Contact = () => {
         const text = await resp.text();
         setStatus({ ok: false, msg: `Server error: ${text || resp.status}` });
       } else {
-        setStatus({ ok: true, msg: "Správa bola odoslaná. Ďakujeme!" });
+        setStatus({ ok: true, msg: "Správa bola odoslaná. Poslali sme potvrdenie na váš email." });
         setName("");
         setEmail("");
         setMessage("");
@@ -105,7 +106,7 @@ const Contact = () => {
                         rel="noopener noreferrer"
                         className="text-muted-foreground hover:text-foreground transition-colors"
                       >
-                        @secondloop
+                        @secondloop.bratislava
                       </a>
                     </div>
                   </div>

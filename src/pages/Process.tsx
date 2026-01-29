@@ -80,7 +80,7 @@ const Process = () => {
             </span>
             <h1 className="section-title">
               Z uteráka na<br />
-              <span className="italic font-bold">módny kúsok</span>
+              <span className="font-bold">módny kúsok</span>
             </h1>
             <p className="text-muted-foreground text-lg leading-relaxed">
               Objavte, ako transformujeme vyradené hotelové uteráky na jedinečné
